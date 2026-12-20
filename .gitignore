@@ -1,0 +1,9 @@
+# Never commit: seller unlock tool, patient data, backups, build outputs
+seller/
+*unlock-maker*
+*.json.bak
+*backup*.json
+DHOOL BILE Backups/
+*.exe
+*.zip
+node_modules/
